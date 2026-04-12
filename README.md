@@ -6,13 +6,11 @@ Welcome to the official GitHub community of **BloomPlus** — a Bloom Community 
 
 🌐 Website: [www.bloomedu.org](https://www.bloomedu.org)
 
----
 
 ## 🎯 Our Mission
 
 BloomPlus is committed to empowering young people — especially those in underserved and remote communities — with access to quality education, mentorship, and multicultural exchange opportunities. The name **Bloom** (蒲公英) represents the spirit of growth and possibility: we believe opportunity can take root and flourish anywhere.
 
----
 
 ## 🌱 Key Programs
 
@@ -24,7 +22,6 @@ BloomPlus is committed to empowering young people — especially those in unders
 | **Volunteer Task Pool** | Digital platform for volunteers to discover, claim, and complete public-interest tasks |
 | **Multicultural Exchange** | Programs fostering international understanding and cross-cultural communication among youth |
 
----
 
 ## 🤝 Get Involved
 
@@ -38,7 +35,6 @@ We welcome volunteers, donors, educators, and developers to join our community!
 
 Visit [bloomedu.org](https://www.bloomedu.org) to learn more about how to get involved.
 
----
 
 ## 💻 Open Source Projects
 
@@ -55,20 +51,17 @@ We follow standard open-source contribution practices:
 
 Please read the `CONTRIBUTING.md` file in each repository for project-specific guidelines.
 
----
 
 ## 📜 Code of Conduct
 
 All community members are expected to uphold our values of respect, inclusivity, and collaboration. We are committed to providing a welcoming environment for everyone regardless of background, experience level, or identity.
 
----
 
 ## 📬 Contact Us
 
 - 📧 Email: [info@bloomedu.org](mailto:info@bloomedu.org)
 - 🌐 Website: [www.bloomedu.org](https://www.bloomedu.org)
 
----
 
 <div align="center">
   <sub>Built with ❤️ by the BloomPlus Community · Bloom Education Fund (上海市蒲公英教育发展基金会)</sub>
