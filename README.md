@@ -2,7 +2,7 @@
 
 > **BLOOM** — *Build Leaders · Open Opportunities · Make Impact*
 
-Welcome to the official GitHub community of **BloomPlus (蒲公英)** — the Shanghai BloomPlus Education Development Foundation (上海市蒲公英教育发展基金会). We are a non-profit education platform dedicated to nurturing the holistic development of youth, bridging educational gaps, and creating lasting social impact.
+Welcome to the official GitHub community of **BloomPlus** — a Bloom Community dedicated to connecting all Bloomers. BloomPlus is powered by the **Bloom Education Fund** (上海市蒲公英教育发展基金会), a non-profit foundation committed to nurturing the holistic development of youth, bridging educational gaps, and creating lasting social impact.
 
 🌐 Website: [www.bloomedu.org](https://www.bloomedu.org)
 
@@ -10,7 +10,7 @@ Welcome to the official GitHub community of **BloomPlus (蒲公英)** — the Sh
 
 ## 🎯 Our Mission
 
-BloomPlus is committed to empowering young people — especially those in underserved and remote communities — with access to quality education, mentorship, and multicultural exchange opportunities. Like the dandelion (蒲公英), we believe knowledge and opportunity can take root anywhere the wind carries them.
+BloomPlus is committed to empowering young people — especially those in underserved and remote communities — with access to quality education, mentorship, and multicultural exchange opportunities. The name **Bloom** (蒲公英) represents the spirit of growth and possibility: we believe opportunity can take root and flourish anywhere.
 
 ---
 
@@ -65,11 +65,11 @@ All community members are expected to uphold our values of respect, inclusivity,
 
 ## 📬 Contact Us
 
+- 📧 Email: [info@bloomedu.org](mailto:info@bloomedu.org)
 - 🌐 Website: [www.bloomedu.org](https://www.bloomedu.org)
-- 📧 For partnerships, volunteering, or general inquiries, please visit our website for contact details.
 
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by the BloomPlus Community · 上海市蒲公英教育发展基金会</sub>
+  <sub>Built with ❤️ by the BloomPlus Community · Bloom Education Fund (上海市蒲公英教育发展基金会)</sub>
 </div>
