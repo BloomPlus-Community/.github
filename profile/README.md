@@ -1,4 +1,4 @@
-# 🌼 BloomPlus Community (蒲公英教育平台)
+# 🌼 Bloom+ Community
 
 > **BLOOM** — *Build Leaders · Open Opportunities · Make Impact*
 
